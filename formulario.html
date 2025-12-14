@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <main>
+    <h1 id="formulario">Formulario de Información</h1>
+    <form action="formulario.php" method="POST">
+      <fieldset>
+        <legend>Sus datos</legend>
+
+        <p>
+          <label for="nombre">Nombres y Apellidos</label>
+          <input type="text" maxlength="50" />
+        </p>
+        <p>
+          <label for="pass">Contraseña</label>
+          <input type="password" maxlength="8" />
+        </p>
+        <p>
+          <label for="usuario">usuario</label>
+          <input type="text" disabled value="anonimo" />
+        </p>
+
+        <p>Profesional:</p>
+        <p>
+          <input type="radio" id="pro" />
+          <label for="pro">Profesional</label>
+        </p>
+        <p>
+          <input type="radio" checked id="av" />
+          <label for="av">Avanzado</label>
+        </p>
+        <p>
+          <input type="radio" id="prin" />
+          <label for="prin">Principiante</label>
+        </p>
+      </fieldset>
+      <p>
+        <label for="nacionalidad">Nacionalidad</label>
+      <select name="nacionalidad" id="nac">
+        <option value="espania" selected>España</option>
+        <option value="portugal">Portugal</option>
+        <option value="francia">Francia</option>
+        <option value="italia">Italia</option>
+      </select>
+      </p>
+      
+      <p>
+        <label for="descripcion">Descripción</label>
+        <textarea
+          name="descripcion"
+          id="descripcion"
+          rows="4"
+          cols="50"
+        ></textarea>
+      </p>
+      <p>
+        <input type="checkbox" id="info" checked/>
+        <label for="info">Deseo información sobre novedades y ofertas</label>
+      </p>
+      <p>
+        <input type="checkbox" id="info" />
+        <label for="info">Declaro haber leido y aceptar las condiciones generales del programa y la normativa sobre protección de datos</label>
+      </p>
+      <p>
+        <label for="archivo">Adjuntar Foto</label>
+        <input type="file" accept="image/*">
+    </p>
+    <input type="submit" value="Enviar" >
+    <input type="reset" value="Borrar datos">
+    </form>
+    </main>
+  </body>
+</html>

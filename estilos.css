@@ -1,0 +1,69 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Caveat:wght@400..700&family=Chango&family=Pacifico&display=swap');
+
+
+
+main {
+    margin: -17px -7px;
+    background-color: AntiqueWhite;
+}
+
+body {
+    
+    background-image: url("dojo.png");
+    background-size: cover;
+}
+
+
+h1 {
+  font-family: "Pacifico", cursive;
+font-size: 50px;
+ color:#D2691E;
+ text-align: center;
+}
+h2 {font-family: "Caveat", cursive;
+    color: #00008B;
+    font-size: 30px ;
+}
+h3 {
+    font-family:  Arial, Helvetica, sans-serif;
+     font-size:  25px;
+     color: #008B8B;
+}
+p, li {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+  a:visited {
+    color: grey;
+  }
+  a:hover {
+    font-weight: bold;
+  }
+  a:active {
+    color: green;
+  }
+  table {
+    margin:auto;
+    
+  }
+  table, th, td {
+    border: 1px solid brown;
+    border-collapse: collapse;
+    background-color: antiquewhite;
+    width: 33%;
+    
+  }
+  #formulario {
+    font-size:25px ;
+    color: brown;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  label {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+  }
+  legend {
+    font-size: 2em;
+  }
